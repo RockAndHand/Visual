@@ -1,0 +1,390 @@
+<!doctype html>
+<html>
+  <head>
+    <title>feel</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="icon"
+      type="image/png"
+      href="./favicon/favicon-96x96.png"
+      sizes="96x96"
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon/favicon.svg" />
+    <link rel="shortcut icon" href="./favicon/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./favicon/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="./favicon/site.webmanifest" />
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 40px 20px;
+        overflow-x: hidden;
+        font-family:
+          Helvetica Neue,
+          Arial,
+          and sans-serif;
+      }
+
+      body::before {
+        content: "";
+        position: fixed;
+        width: 110%;
+        height: 110%;
+        top: -5%;
+        left: -5%;
+        background:
+          linear-gradient(rgba(20, 20, 30, 0.2), rgba(40, 20, 60, 0.2)),
+          url("./logan-voss-5bxt9UnF5HY-unsplash.jpg") no-repeat center;
+        background-size: cover;
+        animation: bgFloat 25s ease-in-out infinite;
+        z-index: -1;
+      }
+
+      @keyframes bgFloat {
+        0% {
+          transform: scale(1);
+        }
+
+        50% {
+          transform: scale(1.05) translate(-10px, -10px);
+        }
+
+        100% {
+          transform: scale(1);
+        }
+      }
+
+      .login-card {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(20px);
+        border-radius: 18px;
+        padding: 35px;
+        width: 100%;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+        max-width: 600px;
+        color: white;
+      }
+      .main-title {
+        font-size: 42px;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 10px;
+        letter-spacing: 1px;
+      }
+
+      .sub-title {
+        text-align: center;
+        color: #d0d0d0;
+        margin-bottom: 30px;
+        font-size: 15px;
+      }
+
+      .hero-buttons a {
+        border-radius: 12px;
+        padding: 12px;
+        font-weight: 500;
+        transition: 0.3s;
+      }
+
+      .hero-buttons a:hover {
+        transform: translateY(-2px);
+      }
+
+      .about-section {
+        color: #e2e2e2;
+        font-size: 14px;
+        line-height: 1.7;
+      }
+
+      .about-section h4 {
+        margin-bottom: 15px;
+        color: white;
+      }
+      .glass-btn {
+        display: block;
+        text-decoration: none;
+        text-align: center;
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        color: white;
+        border-radius: 14px;
+        padding: 12px;
+        font-weight: 500;
+        transition: all 0.3s ease;
+      }
+
+      .glass-btn:hover {
+        background: rgba(255, 255, 255, 0.14);
+        transform: translateY(-2px);
+        color: white;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+      }
+
+      .glass-btn i {
+        margin-right: 8px;
+      }
+      .photo-section h4 {
+        color: white;
+      }
+      .carousel-img {
+        width: 100%;
+        height: 420px;
+        object-fit: contain;
+        border-radius: 18px;
+        background: rgba(0, 0, 0, 0.25);
+        padding: 8px;
+      }
+      .carousel-img:hover {
+        transform: scale(1.02);
+      }
+      .carousel-inner {
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="login-card">
+      <h1 class="main-title">RockAndHand</h1>
+
+      <p class="sub-title">
+        Creative Developer • PHP Trainee • UI Experimenter
+      </p>
+
+      <div class="hero-buttons">
+        <a
+          href="https://github.com/RockAndHand"
+          target="_blank"
+          class="glass-btn w-100 mb-2"
+        >
+          <i class="bi bi-github"></i>
+          GitHub
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/rahul-nishad-aba84a24b/"
+          target="_blank"
+          class="glass-btn w-100 mb-2"
+        >
+          <i class="bi bi-linkedin"></i>
+          LinkedIn
+        </a>
+
+        <a
+          href="https://rockandhand.github.io/resume/"
+          target="_blank"
+          class="glass-btn w-100 mb-2"
+        >
+          <i class="bi bi-controller"></i>
+          Games & Projects
+        </a>
+
+        <a
+          href="mailto:rahul.nishad.unit@gmail.com"
+          class="glass-btn w-100"
+          title="rahul.nishad.unit@gmail.com"
+        >
+          <i class="bi bi-envelope"></i>
+          Contact Me
+        </a>
+      </div>
+
+      <hr class="my-4" />
+
+      <div class="about-section">
+        <h4>About This Project</h4>
+
+        <p>
+          This site originally started as a small PHP validation assignment.
+          Somewhere during development, curiosity took over.
+        </p>
+
+        <p>
+          What began as a simple form slowly evolved into a complete
+          authentication-style project with animated UI, role-based pages,
+          session handling, admin controls, and experimental frontend effects.
+        </p>
+
+        <p>
+          Right now, this version exists as a lightweight static experience —
+          preserving the visual identity and creative direction of the original
+          project while I continue learning backend development and deployment.
+        </p>
+        <hr class="my-4" />
+
+        <div class="about-section">
+          <h4>About Me</h4>
+
+          <p>
+            I’m someone who gets deeply involved while building things.
+            Sometimes a simple idea turns into an entire system because
+            curiosity keeps pushing me further.
+          </p>
+
+          <p>
+            I enjoy creating interfaces that feel calm, cinematic, and alive —
+            slow moving backgrounds, glassmorphism, subtle animations,
+            atmospheric visuals, and smooth interactions.
+          </p>
+
+          <p>
+            Most of my learning happens through experimentation. One feature
+            leads to another, one bug creates another idea, and suddenly a small
+            project becomes something much bigger than originally planned.
+          </p>
+
+          <p>
+            Right now I’m exploring backend development, PHP, Drupal, UI design,
+            and creative frontend experiences while slowly building toward
+            larger and more complete systems.
+          </p>
+        </div>
+
+        <div class="photo-section">
+          <h4 class="mb-3 text-center">Photography</h4>
+
+          <div
+            id="natureCarousel"
+            class="carousel slide"
+            data-bs-ride="carousel"
+          >
+            <div class="carousel-inner rounded-4 overflow-hidden">
+              <div class="carousel-item active">
+                <img
+                  src="./IMG_20260101_091403.jpg"
+                  class="d-block w-100 carousel-img"
+                  alt="Flamingo Sanctuary"
+                />
+              </div>
+
+              <div class="carousel-item">
+                <img
+                  src="./IMG_20260101_091547.jpg"
+                  class="d-block w-100 carousel-img"
+                  alt="Flowers"
+                />
+              </div>
+
+              <div class="carousel-item">
+                <img
+                  src="./IMG_20260101_091912.jpg"
+                  class="d-block w-100 carousel-img"
+                  alt="Nature"
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="./IMG_20260101_092444.jpg"
+                  class="d-block w-100 carousel-img"
+                  alt="Nature"
+                />
+              </div>
+
+              <div class="carousel-item">
+                <img
+                  src="./IMG_20260102_174236.jpg"
+                  class="d-block w-100 carousel-img"
+                  alt="Nature"
+                />
+              </div>
+
+              <div class="carousel-item">
+                <img
+                  src="./IMG_20260102_174244.jpg"
+                  class="d-block w-100 carousel-img"
+                  alt="Nature"
+                />
+              </div>
+
+              <div class="carousel-item">
+                <img
+                  src="./IMG_20260102_174457.jpg"
+                  class="d-block w-100 carousel-img"
+                  alt="Nature"
+                />
+              </div>
+
+              <div class="carousel-item">
+                <img
+                  src="./IMG_20260102_174645.jpg"
+                  class="d-block w-100 carousel-img"
+                  alt="Nature"
+                />
+              </div>
+            </div>
+
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#natureCarousel"
+              data-bs-slide="prev"
+            >
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#natureCarousel"
+              data-bs-slide="next"
+            >
+              <span class="carousel-control-next-icon"></span>
+            </button>
+          </div>
+        </div>
+        <hr class="my-4" />
+
+        <div class="about-section">
+          <h4>Flamingo Sanctuary & Photography</h4>
+
+          <p>
+            Some of the photographs on this site were taken around the mangroves
+            and wetland regions connected to the Thane Creek Flamingo ecosystem
+            near Bhandup.
+          </p>
+
+          <p>
+            The sanctuary region is one of Mumbai’s most surprising natural
+            spaces — a place where mangroves, wetlands, migratory birds, salt
+            pans, creeks, and city infrastructure somehow coexist together.
+          </p>
+
+          <p>
+            During winter migration seasons, thousands of flamingos and other
+            bird species arrive in the region, turning parts of the creek into a
+            massive living landscape of movement and color.
+          </p>
+
+          <p>
+            Beyond photography, these places helped inspire the visual mood of
+            this project — dreamy motion, soft lighting, atmospheric colors, and
+            calm movement.
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
